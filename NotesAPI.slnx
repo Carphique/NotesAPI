@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../NotesAPI.Tests/NotesAPI.Tests.csproj" />
+  <Project Path="NotesAPI.csproj" />
+</Solution>
